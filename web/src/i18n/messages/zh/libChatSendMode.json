@@ -1,4 +1,4 @@
 {
-  "enter": "Enter 发送，Shift+Enter 换行",
-  "ctrl-enter": "Ctrl+Enter 发送，Enter 换行"
+  "enter": "Enter to send, Shift+Enter for newline",
+  "ctrl-enter": "Ctrl+Enter to send, Enter for newline"
 }

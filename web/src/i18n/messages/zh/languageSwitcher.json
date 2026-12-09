@@ -1,5 +1,5 @@
 {
-  "label": "切换语言：{locale}。点击切换",
+  "label": "Current language: {locale}. Click to switch",
   "zh": "中文",
   "en": "English"
 }

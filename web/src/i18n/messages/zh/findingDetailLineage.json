@@ -1,5 +1,5 @@
 {
-  "empty": "无链路可展示（该漏洞未关联探索节点，或所属任务已删除）。",
-  "noLineage": "无链路",
-  "loading": "加载中…"
+  "empty": "No attack chain to show (this finding is not linked to an exploration node, or its task was deleted).",
+  "noLineage": "No attack chain",
+  "loading": "Loading…"
 }

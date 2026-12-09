@@ -1,11 +1,11 @@
 {
-  "sourceMismatch": "审批来源与当前会话不一致",
-  "cannotLocateExecution": "无法定位原始执行",
-  "toolCallNotFoundMayBeDeleted": "会话中未找到对应工具调用，记录可能已删除",
-  "toolCallNotFound": "会话中未找到对应工具调用",
-  "cannotLocatePrefix": "无法定位：{error}",
-  "expandedToolCall": "已展开审批 #{id} 对应的工具调用",
-  "loadingPosition": "正在加载审批 #{id} 所在的对话位置…",
-  "retryLocate": "重试定位",
-  "cancelLocate": "取消定位"
+  "sourceMismatch": "The approval source doesn't match the current session",
+  "cannotLocateExecution": "Unable to locate the original execution",
+  "toolCallNotFoundMayBeDeleted": "The matching tool call wasn't found in this session; the record may have been deleted",
+  "toolCallNotFound": "The matching tool call wasn't found in this session",
+  "cannotLocatePrefix": "Unable to locate: {error}",
+  "expandedToolCall": "Expanded the tool call for approval #{id}",
+  "loadingPosition": "Loading the conversation position for approval #{id}…",
+  "retryLocate": "Retry",
+  "cancelLocate": "Cancel"
 }

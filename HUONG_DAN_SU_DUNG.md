@@ -74,8 +74,9 @@ chuyển tới `/setup` để đặt mật khẩu admin.
 ```bash
 git clone https://github.com/trhhubsd/ARTEX
 cd ARTEX
-cp .env.example .env        # điền POSTGRES_PASSWORD = Postgres, tuỳ chọn ANTHROPIC_API_KEY
-docker compose up -d        # kéo image tomicdd/artex + postgres
+cp .env.example .env        # clone file biến môi trường 
+ARTEX_TAG=local             # set bản artex cần chạy được build từ local
+docker compose up -d artex  # build docker => tự hiểu là lấy bản local vì mình đã set ở file .env
 # → http://localhost:8787
 ```
 

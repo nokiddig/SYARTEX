@@ -15,7 +15,9 @@ services:
     restart: unless-stopped
 
   artex:
-    image: 
+    image: artex:local
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
     depends_on:
       postgres:
         condition: service_healthy
@@ -30,6 +32,9 @@ services:
     ports:
       - "8787:8787"
       - "127.0.0.1:8788:8788"
+    dns:
+      - 8.8.8.8
+      - 8.8.4.4
     volumes:
       # Bind the data directory (jwt.key, SQLite, etc.) to data/ in the project root,
       # so it can be inspected/backed up directly on the host and survives container rebuilds.

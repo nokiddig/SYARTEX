@@ -1,11 +1,11 @@
 {
-  "finding": "漏洞",
-  "asset": "资产",
-  "company": "企业",
-  "endpoint": "接口",
+  "finding": "Finding",
+  "asset": "Asset",
+  "company": "Company",
+  "endpoint": "Endpoint",
   "ip": "IP",
-  "app": "应用",
-  "root_domain": "域名",
-  "subdomain": "子域名",
-  "service": "服务"
+  "app": "App",
+  "root_domain": "Domain",
+  "subdomain": "Subdomain",
+  "service": "Service"
 }

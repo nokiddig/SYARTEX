@@ -1,8 +1,8 @@
 {
-  "noTodo": "本会话暂无 Todo",
-  "viewRecent": "查看最近 Todo",
-  "recentTodo": "最近 Todo",
-  "loading": "加载中…",
-  "empty": "（空）",
-  "parseError": "解析 Todo 失败"
+  "noTodo": "No todos in this session",
+  "viewRecent": "View recent todos",
+  "recentTodo": "Recent todos",
+  "loading": "Loading…",
+  "empty": "(empty)",
+  "parseError": "Failed to parse todos"
 }
